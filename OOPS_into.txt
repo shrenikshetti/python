@@ -1,0 +1,66 @@
+Everything in python is an object.
+
+OOPs
+- Object Orienterd programming 
+
+OOP's is more of a concept which lays out a set of protocols/rules that the lang should follow and once they are fully compliant, they are called as oops based lang
+
+adv:
+a. code reusability.
+b. code maintainbility.
+c. efficient use of memory - which in turn helps in "scalability"
+d. provides data and implementation hiding.
+
+4 pillars of OOPs are:
+inheritance, polymorphism, abstraction, and encapsulation.
+
+
+Python is a general purpose lang -> scripting, web devl, app dev, data analytics, 
+
+
+Class and Objects:
+
+data - variables inside a class 
+properties - Methods - functions defined inside a class.
+
+class -> is a blueprint of an object.
+object -> is a physical memory location - on the heap memory (0x101) - allocated to each entity
+instance -> reference to the object.
+
+We should envisage everything around us in real-time to map those to objects (and thus classes)
+
+eg phone 
+what are the propeties of a phone?
+or what are the actions that you can do on the phone ----> behavior of the phone
+
+Phone - is our object who has diff properites(variables) and can do the above named actions or behaviors(methods) 
+---> all of the above together is called a class. 
+
+class = properties(variables) + behaviors(methods) around that entity(object) - phone.
+
+instance ref -> we never modify the object "directly" but we use a reference to that memory location that is allocated by the object and this reference is called the object instance.
+
+
+buying a flat/apartment.
+
+Step 1: Builder goes to an Architect - just to create a document called blueprint. (floor map) - class
+Step 2: Builder creates the many flats/apartments - and this is done via - instance (reference to the object)
+Step 3: We pay and buy for eg a 2br (2br - flat 222 is yours now) - object.
+
+
+how to create a class 
+a. class Classname:
+    Lines of code inside a class
+
+b. class Classname():
+
+
+c. 
+
+how to create an object:
+    Classname() - this is how you create an object
+
+
+how to create a reference.
+obj_ref = Classname() 
+
